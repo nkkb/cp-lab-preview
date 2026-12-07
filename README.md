@@ -56,7 +56,7 @@ from those records.
 ## The digital twins
 
 The plans are hard to judge from a table, so I built two 3D viewers that replay them. They run in
-a normal browser and in a VR headset's browser.
+a normal browser and in a VR headset's browser. The 3D viewers were built with the help of a coding agent.
 
 ### Construction site
 
@@ -102,11 +102,7 @@ it changed. I'll share the report here once the results are final.
   numbers are not competition entries (the competition used a different time rule).
 - **Three runs per setting** show the spread but are too few for significance tests.
 
-## How it was made
-
-I developed the code and wrote the documentation with the help of an AI coding assistant. I
-designed the project and directed the work. All experiments were run, checked and interpreted
-on my machine, and every number comes from the recorded runs.
+## Data and tools
 
 Benchmark data: ITC-2007 (course timetabling), Brandimarte (flexible job-shop), PSPLIB (project
 scheduling), all public. Solver: Google OR-Tools CP-SAT. 3D: three.js and WebXR.
