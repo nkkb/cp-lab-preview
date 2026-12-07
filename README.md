@@ -4,7 +4,7 @@ Previews of **cp-lab**, my independent research project on constraint programmin
 scheduling problems. This repository has only images and explanations. The code is in a separate,
 private repository for now; I'm happy to share it on request.
 
-*Ilyes Nekkab · started December 2026 · work in progress*
+*Ilyes Nekkab · working on scheduling since 2024 · this repository since December 2026 · work in progress*
 
 ![Construction-site twin replaying a CP-SAT plan](images/site-timeline.gif)
 
@@ -24,6 +24,12 @@ have become strong enough to compete with specialist methods. I wanted to see fo
 > **How far does a general constraint programming solver get on hard scheduling problems when
 > the schedule also has to survive real conditions** (limited storage space, truck deliveries,
 > weather, breakdowns, and the need to keep a plan stable when something changes)?
+
+I've been working on scheduling problems for about two years, since 2024, starting with university
+timetabling. Along the way the question kept growing: from timetables to production plans, then to
+building sites, where a schedule also has to deal with deliveries, storage space and weather. In
+December 2026 I started this repository from scratch as an independent, open version of that work:
+new code, public benchmarks and generated data only, and every run recorded.
 
 I use Google's open-source solver CP-SAT (OR-Tools) on four problems. Every solution is re-scored
 by a checker I wrote myself, so no result relies on the solver's own numbers. Everything runs on
